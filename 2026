@@ -1,0 +1,526 @@
+You've completed most of the **Microsoft Learn – Introduction to GitHub** module. Here's a concise, exam-focused revision based on the content you shared. 
+
+# Microsoft Learn – Introduction to GitHub (Quick Notes)
+
+## 1. What is Git?
+
+Git is a **Distributed Version Control System (DVCS)** used to:
+
+* Track file changes
+* Maintain version history
+* Collaborate with developers
+* Roll back to previous versions
+
+---
+
+## 2. What is GitHub?
+
+GitHub is a **cloud-based platform built on Git** that provides:
+
+* Repository hosting
+* Collaboration
+* AI tools (Copilot)
+* Security
+* CI/CD
+* Project management
+
+### Five Pillars of GitHub
+
+| Pillar        | Purpose                                 |
+| ------------- | --------------------------------------- |
+| AI            | GitHub Copilot, AI-powered coding       |
+| Collaboration | Pull Requests, Issues, Discussions      |
+| Productivity  | GitHub Actions, automation              |
+| Security      | Dependabot, Secret Scanning, CodeQL     |
+| Scale         | Millions of developers and repositories |
+
+---
+
+# Repository
+
+A repository (repo) stores
+
+* Source code
+* Files
+* Commit history
+* Branches
+* Issues
+* Pull Requests
+
+Can be
+
+* Public
+* Private
+
+---
+
+# Clone Repository
+
+Download repository to local computer.
+
+```bash
+git clone <repository-url>
+
+cd repository-name
+```
+
+---
+
+# Create Repository
+
+Steps
+
+1. GitHub
+2. New Repository
+3. Enter name
+4. Public/Private
+5. Create Repository
+
+---
+
+# Add File
+
+1. Add File
+2. Create New File
+3. Write content
+4. Commit Changes
+
+---
+
+# Branch
+
+A branch is an independent copy of the project.
+
+Purpose
+
+* Develop features
+* Fix bugs
+* Experiment safely
+
+Default branch
+
+```
+main
+```
+
+Create branch
+
+```bash
+git checkout -b feature-name
+```
+
+---
+
+# Commit
+
+A commit records changes.
+
+Example
+
+```bash
+git commit -m "Added login page"
+```
+
+Every commit has
+
+* Unique ID
+* Timestamp
+* Author
+* Message
+
+---
+
+# File States
+
+```
+Untracked
+↓
+
+Tracked
+
+↓
+
+Modified
+
+↓
+
+Staged
+
+↓
+
+Committed
+```
+
+---
+
+# Pull Request (PR)
+
+A Pull Request requests merging one branch into another.
+
+Workflow
+
+```
+Create Branch
+
+↓
+
+Commit Changes
+
+↓
+
+Open Pull Request
+
+↓
+
+Review
+
+↓
+
+Approve
+
+↓
+
+Merge
+```
+
+---
+
+# GitHub Flow
+
+Simple workflow
+
+```
+Create Branch
+
+↓
+
+Edit Code
+
+↓
+
+Commit
+
+↓
+
+Open Pull Request
+
+↓
+
+Review
+
+↓
+
+Merge
+
+↓
+
+Delete Branch
+```
+
+Best for
+
+* Continuous development
+* Agile teams
+* Fast releases
+
+---
+
+# Git Flow
+
+Structured workflow.
+
+Main branches
+
+```
+master/main
+
+develop
+
+feature/*
+
+release/*
+
+hotfix/*
+```
+
+Used for
+
+* Enterprise projects
+* Scheduled releases
+* Multiple versions
+
+---
+
+# GitHub Flow vs Git Flow
+
+| GitHub Flow           | Git Flow          |
+| --------------------- | ----------------- |
+| Simple                | Complex           |
+| One main branch       | Multiple branches |
+| Continuous deployment | Release based     |
+| Small teams           | Enterprise        |
+
+---
+
+# Issues
+
+Issues track
+
+* Bugs
+* Tasks
+* Enhancements
+* Feature requests
+
+Example
+
+```
+Bug:
+Login button not working
+```
+
+Can assign
+
+* Labels
+* Milestones
+* Assignees
+
+---
+
+# Discussions
+
+Used for
+
+* Questions
+* Ideas
+* Polls
+* Community
+
+Unlike Issues
+
+Discussions are **not necessarily actionable work**.
+
+Categories
+
+* Announcements
+* General
+* Ideas
+* Polls
+* Q&A
+* Show & Tell
+
+---
+
+# Issues vs Discussions
+
+| Issues     | Discussions        |
+| ---------- | ------------------ |
+| Track work | Conversation       |
+| Bugs       | Questions          |
+| Tasks      | Ideas              |
+| Can assign | Cannot assign work |
+
+---
+
+# Notifications
+
+GitHub notifies you when
+
+* Mentioned
+* Assigned
+* Commented
+* PR updated
+* Issue updated
+
+Notification types
+
+* Email
+* Web
+* Mobile
+
+Watch options
+
+* Watching
+* Not Watching
+* Ignore
+* Custom
+
+---
+
+# GitHub Pages
+
+Hosts static websites from repositories.
+
+Supports
+
+* HTML
+* CSS
+* JavaScript
+
+Common uses
+
+* Portfolio
+* Documentation
+* Project Website
+
+---
+
+# Gists
+
+Mini repositories.
+
+Used for
+
+* Code snippets
+* Config files
+* Notes
+
+Can
+
+* Fork
+* Clone
+* Version control
+
+Do **not** store passwords or secrets.
+
+---
+
+# Wiki
+
+Repository documentation.
+
+Used for
+
+* User guides
+* Project documentation
+* Design notes
+
+---
+
+# Feature Preview
+
+Lets users test experimental GitHub features before public release.
+
+---
+
+# Important Git Commands
+
+```bash
+git clone URL
+
+git checkout -b branch-name
+
+git add .
+
+git commit -m "message"
+
+git push
+
+git pull
+```
+
+---
+
+# Important Interview Questions
+
+### What is Git?
+
+A distributed version control system.
+
+---
+
+### What is GitHub?
+
+A cloud platform built on Git for collaboration.
+
+---
+
+### What is a Repository?
+
+A storage location for project files and history.
+
+---
+
+### What is Branch?
+
+An isolated line of development.
+
+---
+
+### What is Commit?
+
+A snapshot of changes.
+
+---
+
+### What is Pull Request?
+
+A request to merge one branch into another after review.
+
+---
+
+### Difference between Issue and Discussion?
+
+Issue → Track work.
+
+Discussion → Community conversation.
+
+---
+
+### What is GitHub Pages?
+
+Static website hosting service.
+
+---
+
+### What are Gists?
+
+Mini Git repositories for sharing snippets.
+
+---
+
+### What is GitHub Flow?
+
+```
+Branch
+→ Commit
+→ Pull Request
+→ Review
+→ Merge
+→ Delete Branch
+```
+
+---
+
+# One-Page Memory Map
+
+```text
+Git
+│
+├── Repository
+│     ├── Files
+│     ├── History
+│     └── Branches
+│
+├── Branch
+│     └── Commit
+│            └── Pull Request
+│                    └── Merge
+│
+├── Issues
+├── Discussions
+├── Wiki
+├── Gists
+├── Notifications
+└── GitHub Pages
+```
+
+## For your current learning path
+
+Since your goal is to build skills in **AI development, Git, and GitHub**, this module provides the foundation you'll use in almost every project. After finishing the guided exercise ("Create repository → Branch → Commit → Pull Request → Merge"), your next practical step should be to:
+
+1. Create your own GitHub repository.
+2. Clone it locally.
+3. Make changes using Git commands (instead of only the web interface).
+4. Push those changes and create a pull request.
+
+That hands-on practice will reinforce everything covered in this module.
